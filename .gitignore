@@ -1,0 +1,32 @@
+# Sony firmware and anything derived from it: never commit
+BODYDATA.DAT
+*.DAT
+*.dat
+*.dmg
+Update_*
+fdat.bin
+firmware.tar
+work/
+extracted/
+unpacked/
+dumps/
+*.bin
+
+# camera footage and frame grabs
+*.MP4
+*.mp4
+*.MOV
+*.mov
+*.MXF
+*.mxf
+*.png
+*.XML
+
+# results: keep CSV/JSON/notes, drop media (covered above)
+
+# python
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
